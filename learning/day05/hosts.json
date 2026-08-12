@@ -1,0 +1,22 @@
+[
+  {
+    "hostname": "api.example.com",
+    "ports": [443, 8443],
+    "tls_version": "1.3"
+  },
+  {
+    "hostname": "legacy.example.com",
+    "ports": [443],
+    "tls_version": ""
+  },
+  {
+    "hostname": "db.example.com",
+    "ports": [5432, 443],
+    "tls_version": "1.2"
+  },
+  {
+    "hostname": "old.example.com",
+    "ports": [80],
+    "tls_version": null
+  }
+]
