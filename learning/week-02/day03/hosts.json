@@ -1,0 +1,40 @@
+[
+  {
+    "hostname": "server01",
+    "port": 443,
+    "tls_version": "TLSv1.3"
+  },
+  {
+    "hostname": "server02",
+    "port": 80,
+    "tls_version": ""
+  },
+  {
+    "hostname": "server03",
+    "port": 443,
+    "tls_version": null
+  },
+  {
+    "hostname": "server04",
+    "port": 8080
+  },
+  {
+    "hostname": "server05",
+    "port": 443,
+    "tls_version": "TLSv1.2"
+  },
+  {
+    "hostname": "server06",
+    "port": 80,
+    "tls_version": ""
+  },
+  {
+    "hostname": "server07",
+    "port": 22
+  },
+  {
+    "hostname": "server08",
+    "port": 443,
+    "tls_version": "TLSv1.3"
+  }
+]
